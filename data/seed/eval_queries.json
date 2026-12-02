@@ -1,0 +1,10 @@
+[
+  {
+    "query": "diabetes cardiovascular complications",
+    "notes": "Label relevant papers manually after seeding; used by evaluate_retrieval.py heuristics."
+  },
+  {
+    "query": "chest x-ray pneumonia deep learning",
+    "notes": "Image-derived concept retrieval evaluation query."
+  }
+]

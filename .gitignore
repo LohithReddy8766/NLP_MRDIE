@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Data & models
+data/*.db
+data/uploads/
+data/index/
+data/cache/
+models/weights/
+*.faiss
+chroma/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+/tmp/
+data/*.db-*
+.env.*
+!.env.example

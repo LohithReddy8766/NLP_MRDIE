@@ -1,0 +1,12 @@
+[
+  {
+    "query": "diabetes cardiovascular complications",
+    "precision@5": 0.8,
+    "retrieved": 20
+  },
+  {
+    "query": "Alzheimer biomarkers",
+    "precision@5": 1.0,
+    "retrieved": 20
+  }
+]
